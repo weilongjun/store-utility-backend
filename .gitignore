@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.windows
+config.local.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads and temp files
+uploads/*
+!uploads/.gitkeep
+temp/*
+!temp/.gitkeep
+exports/*
+!exports/.gitkeep
+backups/*
+!backups/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# TypeScript cache
+*.tsbuildinfo
