@@ -86,5 +86,13 @@
   "parses": [],
   "flags": [],
   "iqiyi": [],
-  "lives": []
+  "lives": [
+    {
+      "name": "Adult",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/weilongjun/store-utility-backend@main/adult-live.txt",
+      "playerType": 1,
+      "ext": ""
+    }
+  ]
 }
